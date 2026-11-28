@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/:path*", "destination": "https://api.telegram.org/:path*" }
+    { "source": "/(.*)", "destination": "/api/proxy" }
   ]
 }
